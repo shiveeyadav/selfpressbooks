@@ -1,7 +1,7 @@
 // TEST-ONLY stand-in for better-sqlite3 built on Node's built-in node:sqlite,
 // so the data layer can be exercised where npm packages cannot be installed.
 // eslint-disable-next-line @typescript-eslint/no-var-requires
-const { DatabaseSync } = require('node:sqlite');
+import { DatabaseSync } from 'node:sqlite';
 
 class Db {
   private db: any;

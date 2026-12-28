@@ -10,7 +10,8 @@
     "typecheck": "tsc --noEmit",
     "test": "tsx --test tests/*.test.ts",
     "create-admin": "node scripts/create-admin.mjs",
-    "test:integration": "tsx --tsconfig tests/integration/tsconfig.json --test tests/integration/flow.test.ts"
+    "test:integration": "tsx --tsconfig tests/integration/tsconfig.json --test tests/integration/flow.test.ts",
+    "test:node": "node --experimental-transform-types --import ./tests/node/resolve-hook.mjs --test tests/*.test.ts tests/integration/flow.test.ts"
   },
   "engines": {
     "node": ">=20"
